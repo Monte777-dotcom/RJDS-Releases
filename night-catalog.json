@@ -25,14 +25,14 @@
     {
       "draft": false,
       "prerelease": true,
-      "tag_name": "launcher-night-1006101",
+      "tag_name": "launcher-night-1006102",
       "assets": [
         {
           "name": "RJDS-Launcher.pck",
           "state": "uploaded",
-          "size": 17268580,
-          "digest": "sha256:f312fb6c2b421827bd045feae711153e6380dc8981fed53eff200db4f3d2d195",
-          "browser_download_url": "https://github.com/Monte777-dotcom/RJDS-Releases/releases/download/launcher-night-1006101/RJDS-Launcher.pck"
+          "size": 17955204,
+          "digest": "sha256:0117c4db216607f2a706c628b80390e936725b5cbaef3454dd81a83f287e3803",
+          "browser_download_url": "https://github.com/Monte777-dotcom/RJDS-Releases/releases/download/launcher-night-1006102/RJDS-Launcher.pck"
         }
       ]
     }
