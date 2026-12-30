@@ -4,6 +4,20 @@
     {
       "draft": false,
       "prerelease": true,
+      "tag_name": "launcher-night-1006130",
+      "assets": [
+        {
+          "name": "RJDS-Launcher.pck",
+          "state": "uploaded",
+          "size": 18053448,
+          "digest": "sha256:0ee53de7a13b375fb95ff0106e840904de60a377553a413de9884658df4e5b60",
+          "browser_download_url": "https://github.com/Monte777-dotcom/RJDS-Releases/releases/download/launcher-night-1006130/RJDS-Launcher.pck"
+        }
+      ]
+    },
+    {
+      "draft": false,
+      "prerelease": true,
       "tag_name": "v0.0.1-night-game-1006123",
       "assets": [
         {
