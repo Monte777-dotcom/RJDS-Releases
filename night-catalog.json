@@ -18,21 +18,21 @@
     {
       "draft": false,
       "prerelease": true,
-      "tag_name": "v0.0.1-night-game-1006133",
+      "tag_name": "v0.0.1-night-game-1006134",
       "assets": [
         {
-          "name": "RJDS-Night-Game-1006133.json",
+          "name": "RJDS-Night-Game-1006134.json",
           "state": "uploaded",
-          "size": 1700,
-          "digest": "sha256:c8c80d467a17fb09788c0bd185adbbfe9f193d992c63cacb8977464c6179bc3c",
-          "browser_download_url": "https://github.com/Monte777-dotcom/RJDS-Releases/releases/download/v0.0.1-night-game-1006133/RJDS-Night-Game-1006133.json"
+          "size": 1524,
+          "digest": "sha256:5fe50b28e41fafa2b727557c7ac14353d46299232dbcf127788686620282d67d",
+          "browser_download_url": "https://github.com/Monte777-dotcom/RJDS-Releases/releases/download/v0.0.1-night-game-1006134/RJDS-Night-Game-1006134.json"
         },
         {
-          "name": "RJDS-Night-Game-1006133.delta",
+          "name": "RJDS-Night-Game-1006134.delta",
           "state": "uploaded",
-          "size": 47780660,
-          "digest": "sha256:dbbe42a6cd09e9d87017d6ce7a2e0e5d4c4b9289e27d58071e876c173eed71ab",
-          "browser_download_url": "https://github.com/Monte777-dotcom/RJDS-Releases/releases/download/v0.0.1-night-game-1006133/RJDS-Night-Game-1006133.delta"
+          "size": 47970324,
+          "digest": "sha256:a956c77721c5c206ef7ca7f03598291479afb5c3c9525af82cfbfa446a3454e6",
+          "browser_download_url": "https://github.com/Monte777-dotcom/RJDS-Releases/releases/download/v0.0.1-night-game-1006134/RJDS-Night-Game-1006134.delta"
         }
       ]
     }
