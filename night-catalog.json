@@ -4,49 +4,35 @@
     {
       "draft": false,
       "prerelease": true,
-      "tag_name": "launcher-night-1006130",
+      "tag_name": "launcher-night-1006131",
       "assets": [
         {
           "name": "RJDS-Launcher.pck",
           "state": "uploaded",
-          "size": 18053448,
-          "digest": "sha256:0ee53de7a13b375fb95ff0106e840904de60a377553a413de9884658df4e5b60",
-          "browser_download_url": "https://github.com/Monte777-dotcom/RJDS-Releases/releases/download/launcher-night-1006130/RJDS-Launcher.pck"
+          "size": 16347672,
+          "digest": "sha256:312e71668b8fa60b1a5ac26152eb2d852e38473ce8f2a93bdc1bc7fc3c1da336",
+          "browser_download_url": "https://github.com/Monte777-dotcom/RJDS-Releases/releases/download/launcher-night-1006131/RJDS-Launcher.pck"
         }
       ]
     },
     {
       "draft": false,
       "prerelease": true,
-      "tag_name": "v0.0.1-night-game-1006123",
+      "tag_name": "v0.0.1-night-game-1006133",
       "assets": [
         {
-          "name": "RJDS-Night-Game-1006123.json",
+          "name": "RJDS-Night-Game-1006133.json",
           "state": "uploaded",
-          "size": 1809,
-          "digest": "sha256:28c716f1e8cde6a6431f640fc80d672e08c8eb2e0d69ddaf80e3e3b851d9113e",
-          "browser_download_url": "https://github.com/Monte777-dotcom/RJDS-Releases/releases/download/v0.0.1-night-game-1006123/RJDS-Night-Game-1006123.json"
+          "size": 1700,
+          "digest": "sha256:c8c80d467a17fb09788c0bd185adbbfe9f193d992c63cacb8977464c6179bc3c",
+          "browser_download_url": "https://github.com/Monte777-dotcom/RJDS-Releases/releases/download/v0.0.1-night-game-1006133/RJDS-Night-Game-1006133.json"
         },
         {
-          "name": "RJDS-Night-Game-1006123.delta",
+          "name": "RJDS-Night-Game-1006133.delta",
           "state": "uploaded",
-          "size": 16290703,
-          "digest": "sha256:824ec94c3d8d27fddc14b279a8cb34c58469664de366f5efacc39bb1cc36e6c6",
-          "browser_download_url": "https://github.com/Monte777-dotcom/RJDS-Releases/releases/download/v0.0.1-night-game-1006123/RJDS-Night-Game-1006123.delta"
-        }
-      ]
-    },
-    {
-      "draft": false,
-      "prerelease": true,
-      "tag_name": "launcher-night-1006102",
-      "assets": [
-        {
-          "name": "RJDS-Launcher.pck",
-          "state": "uploaded",
-          "size": 17955204,
-          "digest": "sha256:0117c4db216607f2a706c628b80390e936725b5cbaef3454dd81a83f287e3803",
-          "browser_download_url": "https://github.com/Monte777-dotcom/RJDS-Releases/releases/download/launcher-night-1006102/RJDS-Launcher.pck"
+          "size": 47780660,
+          "digest": "sha256:dbbe42a6cd09e9d87017d6ce7a2e0e5d4c4b9289e27d58071e876c173eed71ab",
+          "browser_download_url": "https://github.com/Monte777-dotcom/RJDS-Releases/releases/download/v0.0.1-night-game-1006133/RJDS-Night-Game-1006133.delta"
         }
       ]
     }
